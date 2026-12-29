@@ -1,2 +1,0 @@
-# DAVI_WK-HUB-ADM
-ndm2347
